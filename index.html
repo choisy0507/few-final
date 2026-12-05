@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Language of Scent</title>
+  <meta name="description" content="An interactive guide to fragrance families, notes, and feels.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="#top">Language of Scent</a>
+    <nav aria-label="Main">
+      <a href="#learn">Learn</a>
+      <a href="#map">Map</a>
+      <a href="#compare">Compare</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section id="top" class="hero">
+      <div class="hero-text">
+        <h1>Language of Scent</h1>
+        <p class="lead">Explore what fragrance terms mean, how they differ, and how they connect.</p>
+        <a class="hero-button" href="#map">Explore the map</a>
+      </div>
+      <!-- main.js draws the ring of family colors -->
+      <div class="hero-ring" id="hero-ring" aria-hidden="true"></div>
+    </section>
+
+    <!-- Learn -->
+    <section id="learn">
+
+      <div class="learn-part">
+        <div class="section-head">
+          <p class="label">Learn 1</p>
+          <h2>Understanding fragrance terms</h2>
+          <p class="sub">Fragrance terms describe different aspects of a scent: its family, notes, and how it feels.</p>
+        </div>
+        <div class="learn-steps">
+          <div class="learn-step">
+            <div class="learn-art" data-layer="1" aria-hidden="true"></div>
+            <p class="learn-caption"><span class="label-family"><span class="dot" data-family-color="floral"></span>Family</span></p>
+            <p class="sub">A category of fragrances grouped by their overall scent impression, such as <span class="ink serif">Floral</span>.</p>
+          </div>
+          <span class="learn-plus" aria-hidden="true">+</span>
+          <div class="learn-step">
+            <div class="learn-art" data-layer="2" aria-hidden="true"></div>
+            <p class="learn-caption"><span class="label-note"><span class="diamond" data-note-color="Rose"></span>Note</span></p>
+            <p class="sub">A recognizable smell within a fragrance, often named after a familiar source, such as <span class="ink medium">Rose</span>.</p>
+          </div>
+          <span class="learn-plus" aria-hidden="true">+</span>
+          <div class="learn-step">
+            <div class="learn-art" data-layer="3" aria-hidden="true"></div>
+            <p class="learn-caption"><span class="label-note"><span class="ring"></span>Feel</span></p>
+            <p class="sub">A word that describes the sensory qualities of a note or family, such as <span class="ink serif italic">Green</span> or <span class="ink serif italic">Sweet</span>.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="learn-part">
+        <div class="section-head">
+          <p class="label">Learn 2</p>
+          <h2>How families and notes connect</h2>
+          <p class="sub">A fragrance family is defined by the overall impression of a scent, not by a fixed set of notes. Different combinations of notes can create different scent impressions, which is why the same note can appear in multiple families.</p>
+        </div>
+        <div class="learn-steps">
+          <div class="learn-step wide">
+            <div class="learn-art wide" id="connect-overview" aria-hidden="true"></div>
+            <p class="learn-caption">Representative notes</p>
+            <p class="sub">The map shows four representative notes for each family. Vanilla, for example, is associated with Ambrée, Floriental, and Gourmand.</p>
+          </div>
+          <span class="learn-plus" aria-hidden="true">→</span>
+          <div class="learn-step wide">
+            <div class="learn-art wide" id="connect-open" aria-hidden="true"></div>
+            <p class="learn-caption">Connections between families</p>
+            <p class="sub">Select a family to see how its notes connect to other families. The dotted lines represent shared notes.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="learn-part">
+        <div class="section-head">
+          <p class="label">Learn 3</p>
+          <h2>The eight fragrance families</h2>
+          <p class="sub">Explore the eight families alongside their representative notes and sensory qualities.</p>
+        </div>
+        <details class="all-families">
+          <summary>Show the full list</summary>
+          <table class="family-table">
+            <thead>
+              <tr><th scope="col">Family</th><th scope="col">Representative notes</th><th scope="col">Family feels</th></tr>
+            </thead>
+            <!-- main.js fills the rows from data.json -->
+            <tbody id="family-rows"></tbody>
+          </table>
+        </details>
+      </div>
+
+    </section>
+
+    <!-- Map -->
+    <section id="map">
+      <div class="section-head">
+        <p class="label">Map</p>
+        <h2>Explore the map</h2>
+        <p class="sub">Select a family, note, or feel to explore its meaning and connections.</p>
+      </div>
+      <!-- map.js builds the interactive map -->
+      <div id="atlas"></div>
+      <!-- small screens: map.js fills this list instead of the map -->
+      <div id="map-list"></div>
+    </section>
+
+    <!-- Compare -->
+    <section id="compare">
+      <div class="section-head">
+        <p class="label">Compare</p>
+        <h2>Understanding scent differences</h2>
+        <p class="sub">Some fragrance terms describe similar or overlapping scent impressions. Compare two feels to understand what they share and how they differ.</p>
+      </div>
+      <!-- compare.js builds the feel picker, diagram and table -->
+      <div id="compare-app"></div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+      <div>
+        <h2>About</h2>
+        <p>Fragrance descriptions often combine different types of terms, making it difficult to imagine how a fragrance might smell. Language of Scent explores these terms and their relationships through visual structure and interaction.</p>
+        <p class="sub">This guide presents selected examples and associations, rather than a complete classification of fragrance. Scent impressions can vary from person to person.</p>
+      </div>
+      <div class="credits">
+        <p class="name">SeungYeon Choi</p>
+        <p>Front-End Web · IMNY-UT 228</p>
+        <p>New York University · Fall 2026</p>
+        <p class="sub">Classification reference: <a href="https://perfumesociety.org">The Perfume Society ↗</a></p>
+        <p><a href="https://github.com/choisy0507">GitHub ↗</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <span class="logo">© 2026 SeungYeon Choi</span>
+    <a class="text-link" href="#top">Back to top ↑</a>
+  </footer>
+
+</body>
+</html>

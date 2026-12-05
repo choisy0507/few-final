@@ -1,0 +1,523 @@
+{
+  "families": {
+    "fresh": {
+      "name": "Fresh",
+      "color": "#C8DDE2",
+      "summary": "Light, refreshing scents with citrus, green, watery, or fruity notes.",
+      "notes": [
+        "Bergamot",
+        "Mint",
+        "Green Apple",
+        "Lemon"
+      ],
+      "feels": [
+        "Citrusy",
+        "Green",
+        "Fruity",
+        "Herbal",
+        "Clean"
+      ]
+    },
+    "floral": {
+      "name": "Floral",
+      "color": "#D4A7AD",
+      "summary": "Flower-centered scents, ranging from light and fresh to rich and intense.",
+      "notes": [
+        "Rose",
+        "Jasmine",
+        "Iris",
+        "Musk"
+      ],
+      "feels": [
+        "Green",
+        "Sweet",
+        "Powdery",
+        "Soapy"
+      ]
+    },
+    "floriental": {
+      "name": "Floriental",
+      "color": "#DEA89B",
+      "summary": "Floral scents made warmer and richer with vanilla, spices, or resins.",
+      "notes": [
+        "Jasmine",
+        "Cinnamon",
+        "Vanilla",
+        "Orange Blossom"
+      ],
+      "feels": [
+        "Sweet",
+        "Warm",
+        "Spicy",
+        "Creamy"
+      ]
+    },
+    "ambree": {
+      "name": "Ambrée",
+      "color": "#D9B98F",
+      "summary": "Warm, rich scents built around resins, vanilla, and sometimes spices or woods.",
+      "notes": [
+        "Frankincense",
+        "Vanilla",
+        "Labdanum",
+        "Cinnamon"
+      ],
+      "feels": [
+        "Warm",
+        "Resinous",
+        "Sweet",
+        "Spicy"
+      ]
+    },
+    "gourmand": {
+      "name": "Gourmand",
+      "color": "#DECBBC",
+      "summary": "Scents inspired by food and desserts, often sweet, creamy, or roasted.",
+      "notes": [
+        "Vanilla",
+        "Caramel",
+        "Cocoa",
+        "Coffee"
+      ],
+      "feels": [
+        "Sweet",
+        "Creamy",
+        "Roasted",
+        "Warm"
+      ]
+    },
+    "chypre": {
+      "name": "Chypre",
+      "color": "#B7C6BA",
+      "summary": "Dry, earthy scents combining bright citrus with mossy and woody notes.",
+      "notes": [
+        "Oakmoss",
+        "Patchouli",
+        "Bergamot",
+        "Labdanum"
+      ],
+      "feels": [
+        "Citrusy",
+        "Earthy",
+        "Dry",
+        "Resinous"
+      ]
+    },
+    "woody": {
+      "name": "Woody",
+      "color": "#CBBFB6",
+      "summary": "Wood-centered scents that range from dry and earthy to smooth and creamy.",
+      "notes": [
+        "Patchouli",
+        "Cedarwood",
+        "Sandalwood",
+        "Vetiver"
+      ],
+      "feels": [
+        "Dry",
+        "Earthy",
+        "Creamy",
+        "Warm"
+      ]
+    },
+    "fougere": {
+      "name": "Fougère",
+      "color": "#B8CEC5",
+      "summary": "Aromatic, herbal scents combining fresh notes with mossy and slightly sweet undertones.",
+      "notes": [
+        "Bergamot",
+        "Lavender",
+        "Coumarin",
+        "Oakmoss"
+      ],
+      "feels": [
+        "Herbal",
+        "Green",
+        "Earthy",
+        "Sweet",
+        "Citrusy"
+      ]
+    }
+  },
+  "notes": {
+    "Lemon": {
+      "color": "#F5D928",
+      "summary": "A sharp, zesty citrus note with a bright, slightly sour character.",
+      "reference": "The smell released when peeling or zesting a fresh lemon.",
+      "feels": [
+        "Citrusy"
+      ]
+    },
+    "Bergamot": {
+      "color": "#CAD83D",
+      "summary": "A fresh citrus note with a slightly bitter, floral edge, softer than lemon.",
+      "reference": "The distinctive citrus aroma of Earl Grey tea.",
+      "feels": [
+        "Citrusy"
+      ]
+    },
+    "Mint": {
+      "color": "#38C5A0",
+      "summary": "A cool, green herbal note with a sharp, refreshing quality.",
+      "reference": "The smell of freshly crushed mint leaves, rather than sweet mint candy.",
+      "feels": [
+        "Green",
+        "Herbal"
+      ]
+    },
+    "Green Apple": {
+      "color": "#79C53E",
+      "summary": "A crisp, tart fruit note with a juicy, slightly green character.",
+      "reference": "The smell of slicing a fresh Granny Smith apple.",
+      "feels": [
+        "Fruity"
+      ]
+    },
+    "Rose": {
+      "color": "#EA4879",
+      "summary": "A floral note that can range from fresh and green to rich and slightly sweet.",
+      "reference": "The scent of fresh garden roses, including their petals and stems.",
+      "feels": [
+        "Green",
+        "Sweet"
+      ]
+    },
+    "Jasmine": {
+      "color": "#FFF5D9",
+      "summary": "A rich white-floral note with a sweet, sometimes slightly fruity character.",
+      "reference": "Fresh jasmine blossoms or the floral aroma of jasmine tea.",
+      "feels": [
+        "Sweet"
+      ]
+    },
+    "Iris": {
+      "color": "#8967D0",
+      "summary": "A soft, powdery floral note with violet-like and slightly woody qualities. In perfumery, it is associated with orris root.",
+      "reference": "Fine cosmetic face powder with a faint violet-like scent.",
+      "feels": [
+        "Powdery",
+        "Dry"
+      ]
+    },
+    "Musk": {
+      "color": "#DAD6D5",
+      "summary": "A skin-like note that can range from clean and powdery to warm and animalic, depending on the type of musk.",
+      "reference": "Clean cotton-scented products or the subtle warmth of skin, depending on the musk used.",
+      "feels": [
+        "Clean",
+        "Soapy",
+        "Powdery",
+        "Warm"
+      ]
+    },
+    "Orange Blossom": {
+      "color": "#FFC078",
+      "summary": "A sweet white-floral note with a rich, slightly citrus-like and honeyed character.",
+      "reference": "Orange blossom water or the fragrant flowers of a bitter orange tree, rather than the fruit itself.",
+      "feels": [
+        "Sweet"
+      ]
+    },
+    "Vanilla": {
+      "color": "#F7E3A1",
+      "summary": "A warm, sweet note with smooth, creamy and sometimes slightly woody qualities.",
+      "reference": "The aroma of a split vanilla bean or pure vanilla extract.",
+      "feels": [
+        "Sweet",
+        "Creamy",
+        "Warm"
+      ]
+    },
+    "Cinnamon": {
+      "color": "#C45D37",
+      "summary": "A warm, sweet-spicy note with a dry, woody edge.",
+      "reference": "The smell of ground cinnamon or a freshly broken cinnamon stick.",
+      "feels": [
+        "Spicy",
+        "Warm",
+        "Sweet"
+      ]
+    },
+    "Labdanum": {
+      "color": "#9D5C22",
+      "summary": "A warm, dense resin note with sweet, leathery and slightly honey-like qualities.",
+      "reference": "Rockrose resin, commonly used to create the warm, resinous character of amber-style perfumes and incense.",
+      "feels": [
+        "Resinous",
+        "Warm",
+        "Sweet"
+      ]
+    },
+    "Frankincense": {
+      "color": "#E4C36C",
+      "summary": "A dry, resinous note with pine-like, citrus and slightly peppery qualities.",
+      "reference": "Frankincense resin used in traditional incense. Burning it adds a separate smoky quality.",
+      "feels": [
+        "Resinous",
+        "Dry"
+      ]
+    },
+    "Caramel": {
+      "color": "#E69B36",
+      "summary": "A rich, sweet note resembling cooked sugar, sometimes with a buttery quality.",
+      "reference": "Sugar turning golden brown while making caramel.",
+      "feels": [
+        "Sweet",
+        "Warm"
+      ]
+    },
+    "Cocoa": {
+      "color": "#925239",
+      "summary": "A dry, bittersweet chocolate-like note, less sugary than milk chocolate.",
+      "reference": "Opening a container of unsweetened cocoa powder.",
+      "feels": [
+        "Roasted",
+        "Dry"
+      ]
+    },
+    "Coffee": {
+      "color": "#52332C",
+      "summary": "A deep, roasted note with slightly bitter, earthy and sometimes nutty qualities.",
+      "reference": "Freshly ground roasted coffee beans.",
+      "feels": [
+        "Roasted"
+      ]
+    },
+    "Oakmoss": {
+      "color": "#74963F",
+      "summary": "An earthy, damp, woody note with a slightly bitter, moss-like character.",
+      "reference": "Damp tree bark and the shaded floor of a forest.",
+      "feels": [
+        "Earthy",
+        "Dry"
+      ]
+    },
+    "Patchouli": {
+      "color": "#705349",
+      "summary": "An earthy, woody-herbal note with dark, slightly sweet qualities.",
+      "reference": "Dried leaves and moist soil, with a deeper woody scent.",
+      "feels": [
+        "Earthy"
+      ]
+    },
+    "Cedarwood": {
+      "color": "#CB8853",
+      "summary": "A dry, clean woody note with a distinct pencil-shaving quality.",
+      "reference": "Freshly sharpened cedar pencils or natural cedarwood blocks.",
+      "feels": [
+        "Dry"
+      ]
+    },
+    "Sandalwood": {
+      "color": "#EBC59B",
+      "summary": "A smooth, soft woody note with a creamy, slightly sweet character.",
+      "reference": "Natural sandalwood or unlit sandalwood incense.",
+      "feels": [
+        "Creamy",
+        "Warm"
+      ]
+    },
+    "Vetiver": {
+      "color": "#A39D48",
+      "summary": "A dry, earthy, root-like note with woody, grassy and sometimes smoky qualities.",
+      "reference": "Dried grass roots mixed with the smell of damp earth.",
+      "feels": [
+        "Earthy",
+        "Dry"
+      ]
+    },
+    "Lavender": {
+      "color": "#B19DEB",
+      "summary": "An aromatic floral-herbal note with a fresh, softly sweet and slightly camphor-like character.",
+      "reference": "Rubbing fresh lavender flowers and leaves between your fingers.",
+      "feels": [
+        "Herbal",
+        "Clean"
+      ]
+    },
+    "Coumarin": {
+      "color": "#D7B85D",
+      "summary": "A warm, sweet note resembling dried hay, with subtle vanilla-like and almond-like qualities.",
+      "reference": "The sweet smell of dried hay, also associated with the aroma of tonka beans.",
+      "feels": [
+        "Sweet",
+        "Dry"
+      ]
+    }
+  },
+  "feels": {
+    "Citrusy": "A fresh, zesty scent resembling citrus fruits, especially their peels. It can range from sharp and sour to sweet or slightly bitter.",
+    "Green": "A scent resembling fresh leaves, grass, or plant stems. It can feel crisp and freshly cut or slightly bitter and grassy.",
+    "Fruity": "A scent resembling fresh or ripe fruit. It can range from crisp and tart, like green apples, to juicy and sweet, like peaches or berries.",
+    "Herbal": "A scent resembling aromatic herbs such as mint, lavender, or rosemary. It can be fresh, cooling, slightly bitter, or medicinal.",
+    "Clean": "An impression of freshness or cleanliness, often associated with freshly washed skin or laundry. It can be light and airy or soft and subtle, without necessarily smelling like soap.",
+    "Soapy": "A scent resembling scented soap or freshly washed skin. It often combines clean floral, citrus, or soft musky qualities.",
+    "Creamy": "A smooth, rounded scent with a soft, rich quality. It can feel milky or buttery and may appear in sweet, floral, or woody scents.",
+    "Powdery": "A soft, dry scent resembling fine cosmetic powder or talcum powder. It can have floral, musky, or slightly sweet qualities.",
+    "Dry": "A scent with little sense of juiciness or moisture. It often has woody, papery, or dusty qualities and may feel less sweet or less creamy.",
+    "Sweet": "A scent resembling sugar, honey, vanilla, or naturally sweet flowers. It can range from light sweetness to rich, syrupy sweetness.",
+    "Warm": "A rich, rounded scent that creates a sense of warmth rather than a literal temperature. It often appears with vanilla, spices, resins, or soft woods.",
+    "Spicy": "A scent resembling aromatic spices. It can be warm and sweet, like cinnamon, or sharp and peppery, like black pepper.",
+    "Roasted": "A scent resembling roasted coffee beans, toasted nuts, or browned cocoa. It can be warm, nutty, slightly bitter, or lightly smoky.",
+    "Earthy": "A scent resembling soil, roots, or the forest floor. It can range from damp and moss-like to dry, woody, or dusty.",
+    "Resinous": "A scent resembling aromatic resins from trees or plants. It can range from warm, sweet, and balsamic to dry, woody, or slightly pine-like."
+  },
+  "comparisons": [
+    {
+      "words": [
+        "Powdery",
+        "Soapy"
+      ],
+      "difference": "Powdery evokes a fine, dry texture; Soapy evokes the recognizable smell of soap.",
+      "examples": [
+        "Cosmetic face powder",
+        "A lathered soap bar"
+      ],
+      "type": "overlap",
+      "relation": "A soft musky scent can feel powdery and soapy at once. The powder-like texture and soap association remain distinct."
+    },
+    {
+      "words": [
+        "Soapy",
+        "Clean"
+      ],
+      "difference": "Soapy is a specific soap-like scent; Clean is a broader impression of freshness.",
+      "examples": [
+        "Scented soap",
+        "Freshly washed laundry"
+      ],
+      "type": "broad",
+      "broad": "Clean",
+      "specific": "Soapy",
+      "relation": "A soap-like scent can be one way to suggest cleanliness. A clean impression does not have to smell like soap."
+    },
+    {
+      "words": [
+        "Green",
+        "Herbal"
+      ],
+      "difference": "Green evokes fresh leaves, grass, and stems; Herbal evokes aromatic herbs.",
+      "examples": [
+        "Freshly cut grass",
+        "Crushed mint leaves"
+      ],
+      "type": "overlap",
+      "relation": "A plant-like scent can be green and herbal together. Mint connects leafy freshness with an aromatic herb character."
+    },
+    {
+      "words": [
+        "Sweet",
+        "Creamy"
+      ],
+      "difference": "Sweet evokes sugar-like sweetness; Creamy evokes smooth, milky richness.",
+      "examples": [
+        "Honey or sugar syrup",
+        "Fresh cream"
+      ],
+      "type": "overlap",
+      "relation": "Sweetness and creaminess can meet in one scent, as in vanilla. Creamy describes a rounded texture; it does not always mean sweet."
+    },
+    {
+      "words": [
+        "Citrusy",
+        "Fruity"
+      ],
+      "difference": "Citrusy focuses on zesty citrus peel; Fruity evokes other recognizable fruit aromas.",
+      "examples": [
+        "Freshly peeled lemon",
+        "Sliced green apple"
+      ],
+      "type": "contrast",
+      "context": "Fruit associations",
+      "relation": "Two ways to imagine fruit: the zest of citrus peel and the crisp or juicy character of other fruit. Their meanings can overlap; this guide lists separate note examples."
+    },
+    {
+      "words": [
+        "Green",
+        "Earthy"
+      ],
+      "difference": "Green evokes fresh vegetation; Earthy evokes soil, roots, and the forest floor.",
+      "examples": [
+        "Crushed green leaves",
+        "Damp forest soil"
+      ],
+      "type": "contrast",
+      "context": "Nature associations",
+      "relation": "Both evoke nature, but point in different directions: fresh growth above the ground and the soil or roots beneath it."
+    },
+    {
+      "words": [
+        "Dry",
+        "Powdery"
+      ],
+      "difference": "Dry suggests little moisture, often woody or papery; Powdery evokes fine cosmetic powder.",
+      "examples": [
+        "Cedar pencil shavings",
+        "Face powder"
+      ],
+      "type": "broad",
+      "broad": "Dry",
+      "specific": "Powdery",
+      "relation": "Powdery gives a dry impression a particular soft, cosmetic texture. A dry scent may instead feel woody or papery, without smelling powdery."
+    },
+    {
+      "words": [
+        "Warm",
+        "Spicy"
+      ],
+      "difference": "Warm is an enveloping feeling; Spicy is a recognizable spice character.",
+      "examples": [
+        "A vanilla bean",
+        "A freshly broken cinnamon stick"
+      ],
+      "type": "qualities",
+      "dimensions": {
+        "Warm": "Feeling",
+        "Spicy": "Character"
+      },
+      "relation": "Warmth describes how a scent feels; spice describes what it evokes. Cinnamon can express both, but spices can also feel sharp or peppery."
+    },
+    {
+      "words": [
+        "Resinous",
+        "Warm"
+      ],
+      "difference": "Resinous evokes aromatic plant resins; Warm describes a broader enveloping impression.",
+      "examples": [
+        "Frankincense resin",
+        "A vanilla bean"
+      ],
+      "type": "qualities",
+      "dimensions": {
+        "Resinous": "Character",
+        "Warm": "Feeling"
+      },
+      "relation": "Resin character and a warm feeling can coexist, as in labdanum. Resinous scents can also be dry or pine-like, so resinous does not always mean warm."
+    }
+  ],
+  "comparisonTypes": {
+    "overlap": "Overlap",
+    "broad": "Broad vs. Specific",
+    "contrast": "Contrast",
+    "qualities": "Different Qualities"
+  },
+  "exampleNotes": {
+    "Cosmetic face powder": "Iris",
+    "A lathered soap bar": "Musk",
+    "Scented soap": "Musk",
+    "Freshly washed laundry": "Lavender",
+    "Freshly cut grass": "Mint",
+    "Crushed mint leaves": "Mint",
+    "Honey or sugar syrup": "Caramel",
+    "Fresh cream": "Vanilla",
+    "Freshly peeled lemon": "Lemon",
+    "Sliced green apple": "Green Apple",
+    "Crushed green leaves": "Mint",
+    "Damp forest soil": "Patchouli",
+    "Cedar pencil shavings": "Cedarwood",
+    "Face powder": "Iris",
+    "A vanilla bean": "Vanilla",
+    "A freshly broken cinnamon stick": "Cinnamon",
+    "Frankincense resin": "Frankincense"
+  }
+}
